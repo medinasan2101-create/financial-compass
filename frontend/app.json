@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Financial Compass",
+    "slug": "financial-compass",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "financialcompass",
+    "userInterfaceStyle": "automatic",
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
